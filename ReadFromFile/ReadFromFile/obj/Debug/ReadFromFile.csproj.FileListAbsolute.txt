@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\bin\Debug\ReadFromFile.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\bin\Debug\ReadFromFile.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\bin\Debug\ReadFromFile.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\obj\Debug\ReadFromFile.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\obj\Debug\ReadFromFile.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\obj\Debug\ReadFromFile.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\obj\Debug\ReadFromFile.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\ReadFromFile\ReadFromFile\obj\Debug\ReadFromFile.pdb

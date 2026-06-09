@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\bin\Debug\PrintDayOfWeek.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\bin\Debug\PrintDayOfWeek.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\bin\Debug\PrintDayOfWeek.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\obj\Debug\PrintDayOfWeek.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\obj\Debug\PrintDayOfWeek.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\obj\Debug\PrintDayOfWeek.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\obj\Debug\PrintDayOfWeek.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintDayOfWeek\PrintDayOfWeek\obj\Debug\PrintDayOfWeek.pdb

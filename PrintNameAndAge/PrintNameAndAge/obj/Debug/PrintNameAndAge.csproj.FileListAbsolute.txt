@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\bin\Debug\PrintNameAndAge.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\bin\Debug\PrintNameAndAge.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\bin\Debug\PrintNameAndAge.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\obj\Debug\PrintNameAndAge.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\obj\Debug\PrintNameAndAge.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\obj\Debug\PrintNameAndAge.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\obj\Debug\PrintNameAndAge.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndAge\PrintNameAndAge\obj\Debug\PrintNameAndAge.pdb

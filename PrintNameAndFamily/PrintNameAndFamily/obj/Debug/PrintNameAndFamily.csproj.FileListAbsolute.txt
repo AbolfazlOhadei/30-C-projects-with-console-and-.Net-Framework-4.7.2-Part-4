@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\bin\Debug\PrintNameAndFamily.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\bin\Debug\PrintNameAndFamily.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\bin\Debug\PrintNameAndFamily.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\obj\Debug\PrintNameAndFamily.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\obj\Debug\PrintNameAndFamily.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\obj\Debug\PrintNameAndFamily.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\obj\Debug\PrintNameAndFamily.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\PrintNameAndFamily\PrintNameAndFamily\obj\Debug\PrintNameAndFamily.pdb
